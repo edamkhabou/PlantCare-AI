@@ -1,0 +1,48 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.csv
+*.h5
+*.keras
+*.ckpt
+.streamlit/
+venv/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.csv
+*.h5
+*.keras
+*.ckpt
+artifacts/
+models/
+reports/
+outputs/
+.ipynb_checkpoints/
+.DS_Store
+streamlit_history.json
+# Dataset and local data
+data/
+pv_extracted/
+
+# Notebook and local tooling
+notebooks/
+.vscode/
+
+# Python wheel / build
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Temp
+*.tmp
+
+.ipynb_checkpoints/
+.DS_Store
+streamlit_history.json
